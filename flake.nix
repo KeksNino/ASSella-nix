@@ -136,7 +136,8 @@
 
             buildInputs = [
               dotnetRuntime
-            ] ++ (with pkgs.qt6; [
+            ]
+            ++ (with pkgs.qt6; [
               qtbase
               qtwayland
               qtsvg
@@ -160,6 +161,7 @@
               cryptography
               numpy
               urllib3
+              rich
             ];
 
             desktopItems = [
