@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     assella-src = {
-      url = "github:niwia/ASSella?ref=v3.1.1";
+      url = "github:niwia/ASSella?ref=v3.2.1";
       flake = false;
     };
 
