@@ -160,8 +160,14 @@
               urwid
               cryptography
               numpy
-              urllib3
               rich
+              pyyaml
+              wsproto
+              pysocks
+              pygments
+              zstandard
+              markdown-it-py
+              capstone
             ];
 
             desktopItems = [

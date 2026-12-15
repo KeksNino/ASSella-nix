@@ -3,16 +3,16 @@
     "assella-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1794517336,
-        "narHash": "sha256-QVSdvuWFlSII1yIK3hxvi4c6FGK4xxljIyOsM0YE9FA=",
+        "lastModified": 1796669580,
+        "narHash": "sha256-OO8K7grb+jzwsHbek5JHu35WPKacGOZf1Blni+IzxD4=",
         "owner": "niwia",
         "repo": "ASSella",
-        "rev": "e2070ba18e2b34db96ab4e431874b69d0187e6cd",
+        "rev": "25c84f7945ecaaeefbcb8c77cb586ef0319e865f",
         "type": "github"
       },
       "original": {
         "owner": "niwia",
-        "ref": "v3.1.1",
+        "ref": "v3.2.1",
         "repo": "ASSella",
         "type": "github"
       }
