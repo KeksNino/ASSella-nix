@@ -15,7 +15,7 @@
     };
 
     vdf-src = {
-      url = "github:solsticegamestudios/vdf/fb88ea7e38a85476743f5601b0c80d5715034623";
+      url = "github:solsticegamestudios/vdf/f47c683c1330f0fcddec034fd49c26e41acd63f2";
       flake = false;
     };
   };
