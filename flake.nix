@@ -51,7 +51,7 @@
             packageOverrides = selfPy: superPy: {
               vdf = selfPy.buildPythonPackage {
                 pname = "vdf";
-                version = "3.4";
+                version = "4.0";
                 src = vdf-src;
                 format = "setuptools";
                 doCheck = false;
