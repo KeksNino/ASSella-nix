@@ -10,7 +10,7 @@
     };
 
     steam-src = {
-      url = "github:solsticegamestudios/steam/1373e885f26bb636225443787f54d4082283e5f3";
+      url = "github:solsticegamestudios/steam/a2278461474e3dd75d7ca78f5ddce4c7d6390c67";
       flake = false;
     };
 
@@ -86,7 +86,7 @@
 
               steam-py = selfPy.buildPythonPackage {
                 pname = "steam";
-                version = "1.4.4";
+                version = "2.0.0-alpha1";
                 src = steam-src;
                 format = "setuptools";
                 doCheck = false;

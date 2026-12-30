@@ -44,34 +44,34 @@
     "steam-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1775241569,
-        "narHash": "sha256-tJ/iLuDe3y3v1wcCsHzQoVhcpT7GC+zUh2ZXbhevI7k=",
+        "lastModified": 1798593417,
+        "narHash": "sha256-dNGv+8HSta6Lul1A1NNSLwTT7C1ku8pAKuOSjylXLtg=",
         "owner": "solsticegamestudios",
         "repo": "steam",
-        "rev": "1373e885f26bb636225443787f54d4082283e5f3",
+        "rev": "a2278461474e3dd75d7ca78f5ddce4c7d6390c67",
         "type": "github"
       },
       "original": {
         "owner": "solsticegamestudios",
         "repo": "steam",
-        "rev": "1373e885f26bb636225443787f54d4082283e5f3",
+        "rev": "a2278461474e3dd75d7ca78f5ddce4c7d6390c67",
         "type": "github"
       }
     },
     "vdf-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1726204017,
-        "narHash": "sha256-MGhzIAy5uLulb57oz6OZ7pHFweHIDxi0WyjnPfGsA/k=",
+        "lastModified": 1771614305,
+        "narHash": "sha256-MK83/IrUGYulAt1z1obUYoL1HxmvdlWmgD2coduo/3s=",
         "owner": "solsticegamestudios",
         "repo": "vdf",
-        "rev": "fb88ea7e38a85476743f5601b0c80d5715034623",
+        "rev": "f47c683c1330f0fcddec034fd49c26e41acd63f2",
         "type": "github"
       },
       "original": {
         "owner": "solsticegamestudios",
         "repo": "vdf",
-        "rev": "fb88ea7e38a85476743f5601b0c80d5715034623",
+        "rev": "f47c683c1330f0fcddec034fd49c26e41acd63f2",
         "type": "github"
       }
     }
