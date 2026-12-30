@@ -10,7 +10,7 @@
     };
 
     steam-src = {
-      url = "github:solsticegamestudios/steam/a2278461474e3dd75d7ca78f5ddce4c7d6390c67";
+      url = "github:solsticegamestudios/steam/1373e885f26bb636225443787f54d4082283e5f3";
       flake = false;
     };
 
@@ -107,6 +107,7 @@
                   vdf
                   pyrate-limiter
                   urllib3
+                  packaging
                 ];
               };
             };
@@ -124,6 +125,8 @@
           assella = python3.pkgs.buildPythonApplication {
             pname = "assella";
             version = "0-unstable-${assella-src.shortRev or "unknown"}";
+
+            dontCheckPythonMetadata = true;
 
             src = assella-src;
             format = "other";
